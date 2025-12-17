@@ -74,11 +74,11 @@ Moves particle up or down to prevent clipping with blocks.
 ### render safe blocks/unsafe blocks/dangerous blocks
 Disables rendering of certain particle states/colors.
 <p align="center">
-  <img src="https://github.com/unitx/addon-media/blob/main/Light%20level%20indicator/safe_blocks_off.png" width="350" />
+  <img src="https://github.com/unitx/addon-media/blob/main/Light%20level%20indicator/safe_blocks_off.png" width="300" />
 &emsp;
-  <img src="https://github.com/unitx/addon-media/blob/main/Light%20level%20indicator/unsafe_blocks_off.png" width="350" />
+  <img src="https://github.com/unitx/addon-media/blob/main/Light%20level%20indicator/unsafe_blocks_off.png" width="300" />
 &emsp;
-<img src="https://github.com/unitx/addon-media/blob/main/Light%20level%20indicator/danger_blocks_off.png" width="350" />
+<img src="https://github.com/unitx/addon-media/blob/main/Light%20level%20indicator/danger_blocks_off.png" width="300" />
   <br />
 &emsp;&emsp;
   <span style="display:inline-block; width:450px; text-align:center;">Safe blocks=off</span>
