@@ -1,5 +1,5 @@
 # In-game settings 
-## Normal settings command
+## Settings command
 The in-game settings can be accessed in-game through a gui by any player who has operator using this command:
 ```
 /lightlevelindicator:settings
