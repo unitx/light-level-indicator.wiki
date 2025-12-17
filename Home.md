@@ -1,32 +1,38 @@
-<div style="text-align: center;">
-  <figure style="display: inline-block; text-align: center;">
-    <img src="https://github.com/unitx/addon-media/tree/main/Light%20level%20indicator/Cover.png" width="150" height="150" />
-  </figure>
-</div>
+<p align="center">
+    <img src="https://github.com/unitx/addon-media/blob/main/Light%20level%20indicator/Cover.png" width="900" />
+<p>
 
-Welcome to the Light level indicator addon wiki!
-
-This wiki lists the relevant information about this addon and it's settings, which can be found on the listed pages or below. The change logs can be found here [Change log](https://github.com/unitx/light-level-indacator/wiki/Change-logs).
+Welcome to the Light level indicator addon wiki. This wiki lists the relevant information about this addon and it's included addon settings. Below the general addon specifications are listed alongside the links to the wiki change-logs, installation, and settings page. 
 
 [Settings](https://github.com/unitx/light-level-indacator/wiki/Settings)
 
 [Installation](https://github.com/unitx/light-level-indacator/wiki/Installation)
+
+[Change logs](https://github.com/unitx/light-level-indacator/wiki/Change-logs).
 
 # Light level indicator
 This addon adds lightlevelindicator toggle command; the command will toggle the light level indicator display displaying information about light levels. The command can be run in survival and be ran by any player. 
 ```
 /lightlevelindicator:toggle
 ``` 
+<p align="center">
+    <img src="https://github.com/unitx/addon-media/blob/main/Light%20level%20indicator/Screenshot 2025-12-16 223437.png" width="700" />
+<p>
 The lightlevelindicator sub-command can be ran to see information about the sky light levels. Running both commands will display a combined information about the block light level and sky light level.
+
 ```
 /lightlevelindicator:toggle true
 ```
+<p align="center">
+<img src="https://github.com/unitx/addon-media/blob/main/Light%20level%20indicator/Screenshot 2025-12-16 223520.png" width="500" />
+<img src="https://github.com/unitx/addon-media/blob/main/Light%20level%20indicator/Screenshot 2025-12-16 223500.png" width="500" />
+<p>
 
 
 ### Text displays light levels
   * Text display light level of blocks and of sky (1-15).
   * Block light level displays the total light level of block (artificial light+sky light).
-  * Sky light level display sky light of block (sky light).
+  * Sky light level displays sky light of block (sky light).
 ### Colors displays risk factor of block.
   * ✅ The green color means that a mob cannot spawn on the block. (Block is lit, mobs cannot spawn) 
   * ⚠️ The yellow color means that a mob can only spawn on the block during night. (Block is not lit, mobs can spawn during night)
@@ -39,3 +45,6 @@ The lightlevelindicator sub-command can be ran to see information about the sky 
   * Nether and End
     * Mobs can always spawn when **light level=0**, color: (red ❌)
     * Mobs cannot spawn **light light level>0**, color: (green ✅)
+
+# Usage rules
+This pack may be used in videos and servers without credit, and modified for personal use. Any links should link directly to the official github, curse forge, or mcpdel. For indirect use/distribution of the pack, as long as you follow the [MIT license](https://github.com/unitx/light-level-indicator/blob/main/LICENSE) you can do whatever you see fit. 
