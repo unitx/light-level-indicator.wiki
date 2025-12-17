@@ -1,6 +1,6 @@
 <div style="text-align: center;">
   <figure style="display: inline-block; text-align: center;">
-    <img src="https://github.com/unitx/addon-media/blob/main/light level indicator/Cover.png" width="150" height="150" />
+    <img src="https://github.com/unitx/addon-media/tree/main/Light%20level%20indicator/Cover.png" width="150" height="150" />
   </figure>
 </div>
 
