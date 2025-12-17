@@ -8,7 +8,7 @@ Welcome to the Light level indicator addon wiki. This wiki lists the relevant in
 
 [Installation](https://github.com/unitx/light-level-indacator/wiki/Installation)
 
-[Change logs](https://github.com/unitx/light-level-indacator/wiki/Change-logs).
+[Change logs](https://github.com/unitx/light-level-indacator/wiki/Change-logs)
 
 # Light level indicator
 This addon adds lightlevelindicator toggle command; the command will toggle the light level indicator display displaying information about light levels. The command can be run in survival and be ran by any player. 
