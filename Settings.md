@@ -82,9 +82,9 @@ Disables rendering of certain particle states/colors.
   <br />
 &emsp;&emsp;
   <span style="display:inline-block; width:450px; text-align:center;">Safe blocks=off</span>
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
 <span style="display:inline-block; width:400px; text-align:center;">Unsafe blocks=off</span>
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
 <span style="display:inline-block; width:450px; text-align:center;">Dangerous blocks=off</span>
 </p>
 
