@@ -24,8 +24,8 @@ The lightlevelindicator sub-command can be ran to see information about the sky 
 /lightlevelindicator:toggle true
 ```
 <p align="center">
-<img src="https://github.com/unitx/addon-media/blob/main/Light%20level%20indicator/Screenshot 2025-12-16 223520.png" width="500" />
-<img src="https://github.com/unitx/addon-media/blob/main/Light%20level%20indicator/Screenshot 2025-12-16 223500.png" width="500" />
+<img src="https://github.com/unitx/addon-media/blob/main/Light%20level%20indicator/Screenshot 2025-12-16 223520.png" width="400" />
+<img src="https://github.com/unitx/addon-media/blob/main/Light%20level%20indicator/Screenshot 2025-12-16 223500.png" width="400" />
 <p>
 
 
