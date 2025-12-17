@@ -18,7 +18,7 @@ This addon adds lightlevelindicator toggle command; the command will toggle the 
 <p align="center">
     <img src="https://github.com/unitx/addon-media/blob/main/Light%20level%20indicator/Screenshot 2025-12-16 223437.png" width="700" />
 <p>
-The lightlevelindicator sub-command can be ran to see information about the sky light levels. Running both commands will display a combined information about the block light level and sky light level.
+The lightlevelindicator sub-command can be ran to see information about the sky light levels. Running both commands will display combined information about the block light level and sky light level.
 
 ```
 /lightlevelindicator:toggle true
