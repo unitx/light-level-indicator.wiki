@@ -42,7 +42,10 @@ The lightlevelindicator sub-command can be ran to see information about the sky 
     * Mobs can always spawn when **light level=0**, color: (red ❌)
     * Mobs can spawn during night when **light level=0** and **sky light level<=7**, color: (yellow ⚠️)
     * Mobs cannot spawn **light light level>0**, color: (green ✅)
-  * Nether and End
+  * Nether
+    * Mobs can always spawn when **light level<=11**, color: (red ❌)
+    * Mobs cannot spawn **light light level>11**, color: (green ✅)
+  * End
     * Mobs can always spawn when **light level=0**, color: (red ❌)
     * Mobs cannot spawn **light light level>0**, color: (green ✅)
 
